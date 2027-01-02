@@ -19,7 +19,6 @@ The way you make it to IOAI or IAIO is by going through your country's selection
 - Canadian olympiad: [IOAI pathway](https://www.ioai-canada.org/) and [IAIO pathway](https://www.iaiocanada.com/)
 - [French olympiad](https://olympiades.ai/)
 - [Malaysian olympiad](https://www.aiolympiad.my/)
-- [Moroccan olympiad](https://morocco-ioai.org/en)
 - [USA olympiad](https://www.usaaio.org/)
 - [Hungarian olympiad](https://mi.versenyportal.hu/en)
 - [Australian olympiad](https://ioai.org.au/)
